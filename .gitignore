@@ -1,0 +1,9 @@
+.m2/
+.vscode/
+client/node_modules/
+client/dist/
+client/.angular/
+server/target/
+server/uploads/
+uploads/
+*.log
